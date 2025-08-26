@@ -1,6 +1,6 @@
 use esp_idf_svc::hal::i2s::{config, I2sDriver};
 
-const SAMPLE_RATE: u32 = 16000;
+const SAMPLE_RATE: u32 = 32000;
 
 static WAV_DATA: &[u8] = include_bytes!("../assets/hello.wav");
 
